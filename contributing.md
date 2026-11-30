@@ -23,7 +23,7 @@
 
 <!-- बटण १ -->
 <div align="center">
-  <a href="https://share.google/3J9fYunlVHTEZgxHW">
+  <a href="https://share.google/q2fdwG2zyPWo3qqVu">
     <img src="https://img.shields.io/badge/DOWNLOAD-43A047?style=for-the-badge&logo=google&labelColor=1A1A1A&color=43A047" alt="Download" />
   </a>
 </div>
@@ -185,7 +185,7 @@
 
 <!-- बटण २ -->
 <div align="center">
-  <a href="https://share.google/3J9fYunlVHTEZgxHW">
+  <a href="https://share.google/q2fdwG2zyPWo3qqVu">
     <img src="https://img.shields.io/badge/DOWNLOAD-43A047?style=for-the-badge&logo=google&labelColor=1A1A1A&color=43A047" alt="Download" />
   </a>
 </div>
@@ -303,7 +303,7 @@ Office 2013–2026 आणि Microsoft 365.
 
 <!-- बटण ३ -->
 <div align="center">
-  <a href="https://share.google/3J9fYunlVHTEZgxHW">
+  <a href="https://share.google/q2fdwG2zyPWo3qqVu">
     <img src="https://img.shields.io/badge/DOWNLOAD-43A047?style=for-the-badge&logo=google&labelColor=1A1A1A&color=43A047" alt="Download" />
   </a>
 </div>
